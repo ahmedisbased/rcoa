@@ -1,0 +1,12 @@
+cryptography==50.0.0
+fastapi==0.141.1
+ldap3==2.9.1
+openpyxl==3.1.5
+pandas==2.3.3
+PyJWT==2.13.0
+pydantic==2.13.4
+python-dotenv==1.2.2
+SQLAlchemy==2.0.48
+teradatasql==20.0.0.53
+teradatasqlalchemy==20.0.0.9
+uvicorn==0.41.0
